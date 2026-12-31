@@ -1,8 +1,0 @@
-name: look-alike
-on: push
-jobs:
-  noop:
-    if: false
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo never
